@@ -1,2 +1,32 @@
-# Habit-Tracker
-A Habit Tracker helps you build positive routines, stay consistent, and achieve your personal goals. Track daily habits, monitor your progress, set reminders, and celebrate milestones. Stay motivated, break bad habits, and turn small daily actions into lasting lifestyle changes.
+
+#  Habit Tracker
+
+A simple and interactive Habit Tracker built using HTML, CSS, and JavaScript.
+
+## Features
+- Add new habits
+- Mark habits as completed
+- Delete habits
+- Daily progress tracking
+- Local Storage data persistence
+- Responsive design
+
+## Technologies
+- HTML5
+- CSS3
+- JavaScript
+- Local Storage
+
+##  Live Demo
+[Click here to try Habit Tracker](YOUR_GITHUB_PAGES_URL)
+
+## Preview
+Add a screenshot of your application here.
+
+## Project Structure
+habit-tracker/
+├── index.HTML
+└── REAMED.Md
+
+##  Author
+Made with  and JavaScript.
